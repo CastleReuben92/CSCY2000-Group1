@@ -6,9 +6,10 @@ Click the Trello Board link to join the board so that we can organize our tasks.
 Trello Board: https://trello.com/invite/b/6ae8f1be1f64542fbe5c403b/ATTI69e0c1c3911253440946bec23151374843122AC8/my-trello-board
 
 
-Project Requirements:
 
 -----------------------------
+
+
 
 Purpose of this Assignment
 
