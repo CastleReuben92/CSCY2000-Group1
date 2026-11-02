@@ -1,5 +1,5 @@
 # CSCY2000-Group1
-This is a private repository for our final project in CSCY 2000, for Group 1. Only Colton, Kasan, and Reuben should have access to this.
+This is a private repository for our final project in CSCY 2000, for Group 1. Only Colton, Kasahn, and Reuben should have access to this.
 
 
 Click the Trello Board link to join the board so that we can organize our tasks.
