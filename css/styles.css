@@ -15,19 +15,29 @@ body {
 
 /* Header */
 header {
-    background-color: #222;
-    color: white;
+    background-color: #3c5953;
+    color: #f2eeef;
     padding: 20px;
     text-align: center;
 }
 
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
 nav {
-    margin-top: 10px;
+    flex: 0 0 auto;
+    font-size: 1.5em;
+    margin-left: 50px;
+    margin-top: 5px;
 }
 
 nav a {
-    color: white;
+    color: #f2eeef;
     text-decoration: none;
+    
     margin: 0 12px;
 }
 
@@ -35,11 +45,29 @@ nav a:hover {
     color: #ccc;
 }
 
+nav li {
+    display: inline;
+}
+
+.logo {
+    flex: 0 0 50px;
+    width: 70px;
+    height: auto;
+}
+
 /* Main Content */
 main {
-    max-width: 1000px;
+    max-width: 70%;
     margin: auto;
     padding: 20px;
+}
+
+h1 {
+    font-size: 4em;
+}
+
+h2 {
+    font-size: 2.5em;
 }
 
 /* Hero Section */
@@ -52,6 +80,12 @@ main {
 
 .hero h2 {
     margin-bottom: 10px;
+}
+
+.hero-image{
+    max-width: 100%;
+    height: auto;
+    border-radius: 0px;
 }
 
 .button {
@@ -74,6 +108,10 @@ main {
     margin-top: 20px;
     padding: 30px;
     border-radius: 8px;
+}
+
+p {
+    font-size: 1.2em;
 }
 
 /* Footer */
