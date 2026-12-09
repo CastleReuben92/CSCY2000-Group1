@@ -73,48 +73,157 @@
             </p>
             <br>
             <br>
-            <div class="donation-form">
                 <h2>Make a Donation</h2>
-                <form id="donation_form">
+                <form class="donation-form">
 
-                    <label for="name">Full Name:</label>
-                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    <div class="form-group">
+                        <label for="name">First Name:</label>
+                        <input type="text" id="name" name="name" placeholder="John" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">Last Name:</label>
+                        <input type="text" id="lastname" name="lastname" placeholder="Doe" required>
+                    </div>
+
+                    <div class="form-group span-full">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                    </div>
+
+                    <div class="form-group span-full">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+                    </div>
+
+                    <div class="grid-spacer span-full" aria-hidden="true"></div>
+
+                    <div class="form-group">
+                        <label for="donation-amount">Donation Amount:</label>
+                        <input type="number" id="donation-amount" name="donation-amount" placeholder="$50.00" required>
+                    </div>
+
+                    <!--billing info section-->
+                    <div class="form-group">
+                        <label for="cardname">Name on Card:</label>
+                        <input type="text" id="cardname" name="cardname" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cardnumber">Card Number:</label>
+                        <input type="text" id="cardnumber" name="cardnumber" placeholder="1234 5678 9012 3456" required>
+                    </div>
+
+                    <div class="form-group span-one"></div>
+
+                    <div class="form-group span-one">
+                        <label for="expdate">Exp Date:</label>
+                        <input type="text" id="expdate" name="expdate" placeholder="MM/YY" required>
+                    </div>
+
+                    <div class="form-group span-one">
+                        <label for="cvv">CVV:</label>
+                        <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                    </div>
                     
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                    <div class="form-group span-full">
+                        <label for="street">Billing Address:</label>
+                        <input type="text" id="street" name="street" placeholder="123 Main Street" required>
+                    </div>
                     
-                    <label for="phone">Phone Number:</label>
-                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
-                    <br><br><br>
-                    <label for="street">Billing Address:</label>
-                    <input type="text" id="street" name="street" placeholder="123 Main Street" required>
-                    
-                    <label for="city">City:</label>
-                    <input type="text" id="city" name="city" placeholder="Cedar City" required>
-                    <br>
-                    <label for="state">State/Territory:</label>
-                    <input type="text" id="state" name="state" placeholder="Utah" required>
+                    <div class="form-group">
+                        <label for="city">City:</label>
+                        <input type="text" id="city" name="city" placeholder="Cedar City" required>
+                    </div>
 
-                    <label for="Country">Country:</label>
-                    <input type="text" id="Country" name="Country" placeholder="United States" required>
-                    <br>
-                    <label for="Postal Code">Postal Code:</label>
-                    <input type="text" id="Postal Code" name="Postal Code" placeholder="12345" required>
-                    <br><br>
-                    <label for="anonymous">Donate anonymously:</label>
-                    <input type="checkbox" id="anonymous" name="anonymous">
+                    <div class="form-group">
+                        <label for="state">State/Territory:</label>
+                        <input type="text" id="state" name="state" placeholder="Utah" required>
+                    </div>
 
-                    <label for="email-list">Join our email list:</label>
-                    <input type="radio" id="email-list" name="email-list" value="yes">
-                    <label for="email-list">Yes</label>
-                    <input type="radio" id="email-list" name="email-list" value="no">
-                    <label for="email-list">No</label>
+                    <div class="form-group">
+                        <label for="Country">Country:</label>
+                        <input type="text" id="Country" name="Country" placeholder="United States" required>
+                    </div>
 
+                    <div class="form-group">
+                        <label for="Postal Code">Postal Code:</label>
+                        <input type="text" id="Postal Code" name="Postal Code" placeholder="12345" required>
+                    </div>
 
-                    <label for="donation-slip">Recieve an emailed donation receipt?</label>
-                    <input type="checkbox" id="donation-slip" name="donation-slip" checked>
-                    <br><br><br>
-                    <button type="submit" id="donate-button">Donate</button>
+                    <!--end billing info section-->
+
+                    <div class="grid-spacer span-full" aria-hidden="true"></div>
+
+                    <div class="form-group radio-group">
+                        <label for="email-list">Join our email list:</label>
+
+                        <div class="radio-options">
+
+                            <div class="radio-option">
+                                <label for="email-list-yes">
+                                    <span>Yes</span>
+                                    <input type="radio" id="email-list-yes" name="email-list" value="yes" checked>
+                                </label>
+                            </div>
+                        
+                            <div class="radio-option">
+                                <label for="email-list-no">
+                                    <span>No</span>
+                                    <input type="radio" id="email-list-no" name="email-list" value="no">
+                                </label>
+                            </div>
+                            
+                        </div>
+                        
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <label for="donation-slip">Recieve an emailed donation receipt?</label>
+
+                        <div class="radio-options">
+
+                            <div class="radio-option">
+                                <label for="donation-slip-yes">
+                                    <span>Yes</span>
+                                    <input type="radio" id="donation-slip-yes" name="donation-slip" value="yes" checked>
+                                </label>
+                            </div>
+                        
+                            <div class="radio-option">
+                                <label for="donation-slip-no">
+                                    <span>No</span>
+                                    <input type="radio" id="donation-slip-no" name="donation-slip" value="no">
+                                </label>
+                            </div>
+                            
+                        </div>
+                        
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <label for="donate-anonymously">Donate anonymously?</label>
+
+                        <div class="radio-options">
+                            <div class="radio-option">
+                                <label for="donate-anonymously-yes">
+                                    <span>Yes</span>
+                                    <input type="radio" id="donate-anonymously-yes" name="donate-anonymously" value="yes" checked>
+                                </label>
+                            </div>
+
+                            <div class="radio-option">
+                                <label for="donate-anonymously-no">
+                                    <span>No</span>
+                                    <input type="radio" id="donate-anonymously-no" name="donate-anonymously" value="no">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid-spacer span-full" aria-hidden="true"></div>
+
+                    <button type="submit" id="donate-button" class="form-group span-full">Donate Now</button>
                 </form>
         </section>
     </main>
