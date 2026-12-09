@@ -71,6 +71,51 @@
             <p>
                 We are dedicated to protecting and preserving the unique wildlife and natural habitats of Southern Utah. Visit our website to learn more about our mission, volunteer opportunities, and how you can contribute to our cause.
             </p>
+            <br>
+            <br>
+            <div class="donation-form">
+                <h2>Make a Donation</h2>
+                <form id="donation_form">
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                    
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
+                    <br><br><br>
+                    <label for="street">Billing Address:</label>
+                    <input type="text" id="street" name="street" placeholder="123 Main Street" required>
+                    
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city" placeholder="Cedar City" required>
+                    <br>
+                    <label for="state">State/Territory:</label>
+                    <input type="text" id="state" name="state" placeholder="Utah" required>
+
+                    <label for="Country">Country:</label>
+                    <input type="text" id="Country" name="Country" placeholder="United States" required>
+                    <br>
+                    <label for="Postal Code">Postal Code:</label>
+                    <input type="text" id="Postal Code" name="Postal Code" placeholder="12345" required>
+                    <br><br>
+                    <label for="anonymous">Donate anonymously:</label>
+                    <input type="checkbox" id="anonymous" name="anonymous">
+
+                    <label for="email-list">Join our email list:</label>
+                    <input type="radio" id="email-list" name="email-list" value="yes">
+                    <label for="email-list">Yes</label>
+                    <input type="radio" id="email-list" name="email-list" value="no">
+                    <label for="email-list">No</label>
+
+
+                    <label for="donation-slip">Recieve an emailed donation receipt?</label>
+                    <input type="checkbox" id="donation-slip" name="donation-slip" checked>
+                    <br><br><br>
+                    <button type="submit" id="donate-button">Donate</button>
+                </form>
         </section>
     </main>
 
