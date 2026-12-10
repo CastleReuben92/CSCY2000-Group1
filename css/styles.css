@@ -144,3 +144,149 @@ footer {
         padding: 40px 15px;
     }
 }
+
+
+/* donation form styles */
+.donation-form {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 2rem;
+
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    gap: 1.15rem;
+    background-color: #C28759;
+    border: 1px solid #f2eeef;
+    border-radius: 10px;
+}
+
+.donation-form h2 {
+    grid-column: 1 / -1;
+    margin: 0 0 0.25rem;
+}
+
+.form-group {
+    grid-column: span 3;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.span-full  { grid-column: 1 / -1; }
+.span-one { grid-column: span 1; }
+
+
+label {
+  margin-bottom: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+#donate-button {
+    background-color: rgb(6, 152, 6);
+    color: #f2eeef;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#donate-button:hover {
+    background-color: rgb(0, 100, 0);
+}
+
+.grid-spacer{
+    min-height: 0.25rem;;
+    border-radius: 0.25rem;
+    background-color: #000000;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem, 1.25rem;
+}
+
+.radio-group-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.radio-options {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.radio-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 0;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  width: auto;
+  padding: 0;
+  margin: 0;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+/* payment dialog rules */
+
+#paymentDialog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 0 auto;
+    padding: 0.5rem 0;
+    background-color: #f2eeef;
+    color: #000;
+}
+
+#paymentDialog h5 {
+    font-weight: bold;
+    text-align: center;
+    margin: 1rem;
+}
+
+.dialog-body {
+    font-size: 12pt;
+    margin: 0 20px;
+}
+
+#acknowledge-btn {
+    flex: auto;
+    background-color: #2086f3;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    padding: 0.25rem 3rem;
+}
+
+.dialog-spacer {
+    background-color: #f2eeef;
+    height: 20px;
+}
+
+#underlined {
+    text-decoration: underline;
+}
