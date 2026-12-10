@@ -9,4 +9,3 @@ form?.addEventListener("submit", (event) => {
     paymentDialog.show();
 });
 
-//for the sidebar images, i'm thinking we index all the animal photos into an array, pick 6 random indexes, and display those photos.
