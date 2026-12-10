@@ -7,7 +7,9 @@
     <title>Donate</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    
+
+    
 
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -68,11 +70,14 @@
     <main>
         <section class="content">
             <h1>Donations</h1>
-            <p>
-                We are dedicated to protecting and preserving the unique wildlife and natural habitats of Southern Utah. Visit our website to learn more about our mission, volunteer opportunities, and how you can contribute to our cause.
-            </p>
+            <br>
+            <p>Supporting the Southern Utah Wildlife Foundation (SUWF) helps safeguard the region’s distinct wildlife and natural habitats—from desert canyons and red-rock mesas to high-elevation forests and waterways—against challenges like habitat fragmentation, drought, and human activity. Through practical conservation, habitat restoration, and community education, SUWF works to keep local ecosystems resilient for future generations while offering clear ways for supporters to get involved, volunteer, and contribute meaningfully to Southern Utah’s wildlife.</p>
+            <br>
+            <p>Your donations help fund practical conservation, habitat restoration, and community education across Southern Utah's desert canyons, red-rock mesas, forests, and waterways. Every gift—whether submitted through the form or sent via Venmo—goes directly toward keeping local wildlife and habitats thriving for future generations.</p>
+            
             <br>
             <br>
+            <!--Donation Form-->
                 <h2>Make a Donation</h2>
                 <form class="donation-form">
 
@@ -103,7 +108,7 @@
                         <input type="number" id="donation-amount" name="donation-amount" placeholder="$50.00" required>
                     </div>
 
-                    <!--billing info section-->
+                    <!--billing info | these are self-explanatory-->
                     <div class="form-group">
                         <label for="cardname">Name on Card:</label>
                         <input type="text" id="cardname" name="cardname" placeholder="John Doe" required>
@@ -150,60 +155,50 @@
                         <label for="Postal Code">Postal Code:</label>
                         <input type="text" id="Postal Code" name="Postal Code" placeholder="12345" required>
                     </div>
+                    <!--end billing info-->
 
-                    <!--end billing info section-->
-
+                    <!--radio buttons | Join email list? | default YES-->
                     <div class="grid-spacer span-full" aria-hidden="true"></div>
-
                     <div class="form-group radio-group">
                         <label for="email-list">Join our email list:</label>
-
                         <div class="radio-options">
-
                             <div class="radio-option">
                                 <label for="email-list-yes">
                                     <span>Yes</span>
                                     <input type="radio" id="email-list-yes" name="email-list" value="yes" checked>
                                 </label>
                             </div>
-                        
                             <div class="radio-option">
                                 <label for="email-list-no">
                                     <span>No</span>
                                     <input type="radio" id="email-list-no" name="email-list" value="no">
                                 </label>
                             </div>
-                            
                         </div>
-                        
                     </div>
 
+                    <!--radio buttons | donation receipt? | default YES-->
                     <div class="form-group radio-group">
                         <label for="donation-slip">Recieve an emailed donation receipt?</label>
-
                         <div class="radio-options">
-
                             <div class="radio-option">
                                 <label for="donation-slip-yes">
                                     <span>Yes</span>
                                     <input type="radio" id="donation-slip-yes" name="donation-slip" value="yes" checked>
                                 </label>
                             </div>
-                        
                             <div class="radio-option">
                                 <label for="donation-slip-no">
                                     <span>No</span>
                                     <input type="radio" id="donation-slip-no" name="donation-slip" value="no">
                                 </label>
                             </div>
-                            
                         </div>
-                        
                     </div>
 
+                    <!--radio buttons | donate anonymously? | default YES-->
                     <div class="form-group radio-group">
                         <label for="donate-anonymously">Donate anonymously?</label>
-
                         <div class="radio-options">
                             <div class="radio-option">
                                 <label for="donate-anonymously-yes">
@@ -211,7 +206,6 @@
                                     <input type="radio" id="donate-anonymously-yes" name="donate-anonymously" value="yes" checked>
                                 </label>
                             </div>
-
                             <div class="radio-option">
                                 <label for="donate-anonymously-no">
                                     <span>No</span>
@@ -221,9 +215,23 @@
                         </div>
                     </div>
 
+                    <!--spacer line-->
                     <div class="grid-spacer span-full" aria-hidden="true"></div>
 
-                    <button type="submit" id="donate-button" class="form-group span-full">Donate Now</button>
+                    <!--submit the form-->
+                    <button type="button" id="donate-button" class="form-group span-full" data-bs-toggle="dialog" data-bs-target="#paymentDialog">Donate Now</button>
+
+                    <!--bootstrap 6 dialog (pop-up message) for payment failure notification-->
+                    <dialog class="dialog" id="paymentDialog" aria-labelledby="paymentDialogLabel">
+                        <!--title-->
+                        <h5 class="dialog-title" id="paymentDialogLabel">Payment Failure</h5>
+                        <!--inform the user of the bad news-->
+                        <div class="dialog-body">
+                            Thank you! This feature is under maintenance. You have not been charged, and you will not be emailed.
+                        </div>
+                        <!--button to acknowledge the message-->
+                        <button type="submit" id="acknowledge-btn" data-bs-dismiss="dialog">Acknowledge</button>
+                    </dialog>
                 </form>
         </section>
     </main>
@@ -232,6 +240,10 @@
         <p>&copy; 2026 My Website. All rights reserved.</p>
     </footer>
 
+
+    <!--scripts here !!!!!!!!!-->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="scripts/script.js"></script>
 </body>
 </html>
 
