@@ -338,3 +338,18 @@ input, select {
 
     border-radius: 10px;
 }
+
+/* volunteer table styles */
+
+table, th, td {
+    border: 2px solid;
+    border-color: #000;
+    border-collapse: collapse;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+th {
+    width: 20%;
+    font-size: 1.5rem;
+}
