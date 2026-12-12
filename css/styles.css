@@ -27,6 +27,24 @@ header {
     gap: 20px;
 }
 
+.header-title {
+    font-weight: bold;
+    
+    font-size: clamp(2.5rem, 4cqw, 3rem);
+}
+
+@media (max-width: 1029px) {
+    .header-title {
+        font-size: clamp(1.5rem, 4cqw, 2.5rem);
+    }
+}
+
+@media (max-width: 462px) {
+    header {
+        padding: 10px;
+    }
+}
+
 nav {
     flex: 0 0 auto;
     font-size: 1.5em;
@@ -71,7 +89,8 @@ main {
 }
 
 h1 {
-    font-size: 4em;
+    font-size: clamp(2.5rem, 4cqw, 4em);
+    margin-bottom: clamp(0.2rem, 1vw, 1rem);
 }
 
 h2 {
@@ -132,18 +151,6 @@ footer {
     text-align: center;
     padding: 15px;
     margin-top: 30px;
-}
-
-/* Mobile Layout */
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    .hero {
-        padding: 40px 15px;
-    }
 }
 
 
