@@ -138,6 +138,7 @@ h2 {
     border-radius: 8px;
 
     height: auto;
+
 }
 
 p {
@@ -460,4 +461,50 @@ th {
 
 .contact-email:hover, .contact-phone:hover {
     color: #6e7483;
+}
+
+
+/* drop down menu styles */
+
+.drop-down-header {
+    width: 100%;
+    height: auto;
+    background-color: #e9ecf0;
+    align-content: center;
+    /*padding-left: 20px;*/
+    padding: 10px 20px;
+
+    /*border-radius: 8px;*/
+
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+
+    animation: bottomCornersOpen;
+    animation-duration: 5s;
+    animation-direction: alternate;
+}
+
+.drop-down-header:hover {
+    background-color: #dde0e3;
+}
+
+.drop-down {
+    width: 100%;
+    height: 0px;
+    overflow: hidden;
+    
+    /*background-color: #e9ecf0;*/
+    background-color: #e9ecf0;
+
+    border-top: dotted 0px #c6c8cb;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.drop-down > p {
+    margin: 0;
+    padding: 20px;
 }
