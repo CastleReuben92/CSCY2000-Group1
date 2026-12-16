@@ -36,5 +36,10 @@ while (animalPhotos.length) {
             document.getElementById("image4").src = aniPicsShuffled[4];
             document.getElementById("image5").src = aniPicsShuffled[5];
 
-//mobile rule for when the sidebar images are gone
+//phone rule for when the sidebar images are gone
     document.getElementById("image6").src = aniPicsShuffled[0];
+
+//tablet rule for when the sidebar images are all on the same side
+    document.getElementById("image7").src = aniPicsShuffled[3];
+    document.getElementById("image8").src = aniPicsShuffled[4];
+    document.getElementById("image9").src = aniPicsShuffled[5];

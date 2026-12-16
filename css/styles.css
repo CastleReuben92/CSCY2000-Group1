@@ -143,7 +143,7 @@ nav {
 }
 
 /* mobile hamburger nav */
-@media (max-width: 800px) {
+@media (max-width: 1000px) {
 
 .desktop-nav-container {
     display: none;
@@ -260,8 +260,8 @@ h2 {
 /* Content Section */
 .content {
     background-color: white;
-    margin-top: 2%;
-    margin-bottom: 2%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
     padding: 30px;
     border-radius: 8px;
 
@@ -358,6 +358,10 @@ input, select {
     gap: 0.5rem, 1.25rem;
 }
 
+.donation-slip {
+    grid-row: span 2;
+}
+
 .radio-group-label {
   font-size: 0.875rem;
   font-weight: 600;
@@ -387,6 +391,19 @@ input, select {
   cursor: pointer;
 }
 
+/* tablet rules for donation page */
+@media (max-width: 1000px) {
+    .blank {
+        display: none;
+    }
+    .expdate {
+        grid-column: span 2;
+    }
+    .radio-group {
+        grid-column: span 6;
+    }
+}
+
 /* mobile rules for donation page */
 @media (max-width: 637px) {
     .donation-form {
@@ -402,13 +419,8 @@ input, select {
     border: 1px solid #f2eeef;
     border-radius: 10px;
 }
-
-    .blank {
-        display: none;
-    }
-
-    .expdate {
-        grid-column: span 2;
+.radio-group {
+        grid-column: span 3;
     }
 }
 
@@ -482,7 +494,7 @@ input, select {
     justify-content: center;
 }
 
-.left-image-pane, .right-image-pane {
+.left-sidebar, .right-image-pane {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -500,6 +512,11 @@ input, select {
     border-radius: 10px;
 }
 
+.left-bottom-image-pane {
+    display: none;
+}
+
+/* content images */
 @media (min-width: 801px) {
     .content-image-container {
         max-width: 0;
@@ -507,10 +524,57 @@ input, select {
         display: none;
     }
 }
+/* tablet style rules for sidebar images */
+@media (max-width: 1000px) {
+    
+    .right-image-pane {
+        display: none;
+    }
 
-/* mobile style rules for sidebar images*/
+    .left-image-pane {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+
+        margin: 0% auto;
+
+        margin-top: 1rem;
+    }
+    .left-bottom-image-pane {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+
+        margin: 0% auto;
+    }
+
+    .left-sidebar {
+        display: flex;
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+        width: auto;
+    }
+
+    .content {
+        margin-right: 1rem;
+    }
+
+    .contact-page-animals {
+        display: none;
+    }
+
+    .contact-page-main {
+        max-width: 95%;
+    }
+
+}
+
+/* phone style rules for sidebar images*/
 @media (max-width: 800px) {
-    .left-image-pane,.right-image-pane {
+    .left-image-pane,.right-image-pane, .left-sidebar {
         max-width: 0px;
         display: none;
     }
@@ -535,6 +599,10 @@ input, select {
         width: 100%;
         height: auto;
         border-radius: 8px;
+    }
+
+    .content {
+        margin-right: 0px;
     }
 }
 
@@ -791,7 +859,7 @@ th {
         align-items: flex-start;
     }
 
-    .left-image-pane,
+    .left-sidebar,
     .right-image-pane {
         flex: 0 0 13%;
         width: 13%;
