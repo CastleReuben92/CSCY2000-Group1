@@ -1,45 +1,59 @@
-//for the sidebar images, i'm thinking we index all the animal photos into an array, pick 6 random indexes, and display those photos.
-
-//actually, let's just shuffle the animalPhotos array and pick the first six
-
-const animalPhotos = [
-    "images/animals/0.jpg", "images/animals/1.jpg", "images/animals/2.jpg", "images/animals/3.jpg", "images/animals/4.jpg",
-    "images/animals/5.jpg", "images/animals/6.jpg", "images/animals/7.jpg", "images/animals/8.jpg", "images/animals/9.jpg",
-    "images/animals/10.jpg", "images/animals/11.jpg", "images/animals/12.jpg", "images/animals/13.jpg", "images/animals/14.jpg",
-    "images/animals/15.jpg", "images/animals/16.jpg", "images/animals/17.jpg", "images/animals/18.jpg", "images/animals/19.jpg",
-    "images/animals/20.jpg", "images/animals/21.jpg", "images/animals/22.jpg", "images/animals/23.jpg", "images/animals/24.jpg"
+// Pair each photograph with its description before shuffling.
+const animalDescriptions = [
+    "A black bear walking on a log",
+    "A black bear with a cub in a grassy meadow",
+    "A bison standing among yellow wildflowers",
+    "A bison rolling in a dusty field",
+    "A bison standing in dry grass",
+    "A spotted wild cat looking out from a tree",
+    "A bobcat standing on a moss-covered branch",
+    "A bobcat resting in the fork of a tree",
+    "A deer crossing a road in front of a car",
+    "An antlered deer standing in sagebrush",
+    "An antlered deer on a rocky hillside",
+    "A bull elk lowering its antlers toward the ground",
+    "A bull elk standing among trees",
+    "A gray fox sitting in a wooded clearing",
+    "A gray fox curled up on the forest floor",
+    "A gray fox standing in a rocky clearing",
+    "A dark bird perched above a red-rock canyon",
+    "A raven on a fence rail with red cliffs behind it",
+    "A rattlesnake coiled on red sand",
+    "A rattlesnake stretched across gravel",
+    "A patterned snake tucked beneath a piece of wood",
+    "A tarantula walking across red sand",
+    "A tarantula on a pebble-covered surface",
+    "A wild turkey displaying its tail feathers",
+    "Three wild turkeys standing in a grassy clearing"
 ];
 
-const animalIndexes = [
-    0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
-]
+const animalPhotos = animalDescriptions.map((alt, index) => ({
+    src: `images/animals/${index}.jpg`,
+    alt
+}));
 
-// shuffle the animalPhotos array, destroying it in the process and transferring its contents to aniPicsShuffled, shuffled
-const aniPicsShuffled = [];
-while (animalPhotos.length) {
-    
-    var randomIndex = Math.floor(Math.random() * animalPhotos.length),
-        element = animalPhotos.splice(randomIndex, 1)
-
-        aniPicsShuffled.push(element[0]);
-
+for (let index = animalPhotos.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [animalPhotos[index], animalPhotos[other]] = [animalPhotos[other], animalPhotos[index]];
 }
 
-// set the sidebar images to the first 6 photos in the shuffled array
-// i know this would be better with a loop, but it was giving me issues
+animalPhotos.slice(0, 10).forEach(({ src, alt }, index) => {
+    const image = document.getElementById(`image${index}`);
+    if (!image) return;
+    image.alt = alt;
+    image.src = src;
+});
 
-
-            document.getElementById("image0").src = aniPicsShuffled[0];
-            document.getElementById("image1").src = aniPicsShuffled[1];
-            document.getElementById("image2").src = aniPicsShuffled[2];
-            document.getElementById("image3").src = aniPicsShuffled[3];
-            document.getElementById("image4").src = aniPicsShuffled[4];
-            document.getElementById("image5").src = aniPicsShuffled[5];
-
-//phone rule for when the sidebar images are gone
-    document.getElementById("image6").src = aniPicsShuffled[0];
-
-//tablet rule for when the sidebar images are all on the same side
-    document.getElementById("image7").src = aniPicsShuffled[3];
-    document.getElementById("image8").src = aniPicsShuffled[4];
-    document.getElementById("image9").src = aniPicsShuffled[5];
+// Once hosted, share the current page rather than assuming who hosts it.
+if (location.protocol === "https:" || location.protocol === "http:") {
+    if (!["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
+        const shareUrl = encodeURIComponent(location.origin + location.pathname);
+        const destinations = {
+            facebook: `https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`,
+            linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`
+        };
+        document.querySelectorAll("footer a[data-share]").forEach(link => {
+            if (destinations[link.dataset.share]) link.href = destinations[link.dataset.share];
+        });
+    }
+}
