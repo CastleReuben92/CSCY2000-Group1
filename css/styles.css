@@ -29,10 +29,17 @@ header {
 
 .header-title {
     font-weight: bold;
-    
+    color: #fff;
     font-size: clamp(2.5rem, 4cqw, 3rem);
 }
 
+.logo {
+    flex: 0 0 50px;
+    width: 70px;
+    height: auto;
+}
+
+/*media rules for the header */
 @media (max-width: 1029px) {
     .header-title {
         font-size: clamp(1.5rem, 4cqw, 2.5rem);
@@ -45,11 +52,126 @@ header {
     }
 }
 
-nav {
-    flex: 0 0 auto;
-    font-size: 1.5em;
+/* rules for the nav */
+.desktop-nav-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
     margin-left: auto;
-    margin-right: 90px;
+    margin-right: 1rem;
+
+    position: relative;
+
+    color: #fff;
+    
+}
+
+.nav-desktop {
+    display: flex;
+    font-size: 1.5em;
+
+    width: auto;
+    height: auto;
+    align-content: center;
+    justify-content: center;
+    padding: 10px 20px;
+
+    border: solid 4px #fff;
+
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+
+    animation: bottomCornersOpen;
+    animation-duration: 5s;
+    animation-direction: alternate;
+
+    background-color: #3c5953;
+
+}
+
+.nav-desktop:hover {
+    background-color: #688580;
+}
+
+.nav-desktop-content {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 0px;
+    overflow: hidden;
+    
+    background-color: #3c5953;
+
+    border: solid 0px #fff;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+
+    box-shadow: 3px 3px 10px black;
+}
+
+.nav-desktop-content > a {
+    margin: 0;
+    padding: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+
+    border-bottom: dotted 2px #fff;
+}
+
+.nav-desktop-content > a:hover {
+    background-color: #688580;
+}
+
+.nav-desktop h3 {
+    font-weight: bold;
+    align-self: center;
+}
+
+nav {
+    display: none;
+}
+
+/* mobile hamburger nav */
+@media (max-width: 800px) {
+
+.desktop-nav-container {
+    display: none;
+}
+
+nav.navbar {
+    display: flex;
+    padding: 0px;
+    margin-left: auto;
+    margin-right: 1rem;
+    
+    width: 60px;
+    flex: 0 0 60px;
+
+    background: transparent;
+}
+
+.navbar .container-fluid {
+    width: auto;
+    padding: 0;
+    border: none;
+}
+.navbar .navbar-toggler {
+    width: auto;
+    height: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
 }
 
 .navlistcontainer {
@@ -65,6 +187,10 @@ nav {
 nav a {
     color: #f2eeef;
     text-decoration: none;
+
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 0.5rem;
     
     margin: 0 12px;
 }
@@ -77,11 +203,13 @@ nav li {
     display: inline;
 }
 
-.logo {
-    flex: 0 0 50px;
-    width: 70px;
+.hamburger-icon {
+    width: 60px;
     height: auto;
+    display: block;
 }
+}
+
 
 /* Main Content */
 main {
@@ -259,6 +387,31 @@ input, select {
   cursor: pointer;
 }
 
+/* mobile rules for donation page */
+@media (max-width: 637px) {
+    .donation-form {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 2rem;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.15rem;
+    background-color: #C28759;
+    border: 1px solid #f2eeef;
+    border-radius: 10px;
+}
+
+    .blank {
+        display: none;
+    }
+
+    .expdate {
+        grid-column: span 2;
+    }
+}
+
 /* payment dialog rules */
 
 #paymentDialog {
@@ -347,6 +500,44 @@ input, select {
     border-radius: 10px;
 }
 
+@media (min-width: 801px) {
+    .content-image-container {
+        max-width: 0;
+        max-height: 0;
+        display: none;
+    }
+}
+
+/* mobile style rules for sidebar images*/
+@media (max-width: 800px) {
+    .left-image-pane,.right-image-pane {
+        max-width: 0px;
+        display: none;
+    }
+
+    main {
+        max-width: 95%;
+    }
+
+    .lower-body {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .content-image-container {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .content-image {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+}
+
 /* volunteer table styles */
 
 table, th, td {
@@ -360,6 +551,42 @@ table, th, td {
 th {
     width: 20%;
     font-size: 1.5rem;
+}
+
+.volunteer-table-tablet {
+    display: none;
+}
+
+.volunteer-table-mobile {
+    display: none;
+}
+
+/* mobile rules for the volunteer table */
+
+@media (max-width: 800px) {
+
+    .volunteer-table {
+        display: none;
+    }
+
+    .volunteer-table-tablet {
+        display: table;
+    }
+}
+
+@media (max-width: 613px) {
+
+    .volunteer-table-tablet {
+        display: none;
+    }
+
+    .volunteer-table-mobile {
+        display: table;
+    }
+
+    th {
+        background-color: #e9ecf0;
+    }
 }
 
 /* contact page styles */
@@ -401,7 +628,7 @@ th {
     width: 13vw;
     height: auto;
 
-    text-align: left;
+    text-align: center;
     align-self: center;
 
     aspect-ratio: 1 / 1;
@@ -423,7 +650,7 @@ th {
 .contact-role {
     font-size: 1rem;
 
-    text-align: left;
+    text-align: center;
     align-self: center;
 }
 
@@ -461,6 +688,34 @@ th {
 
 .contact-email:hover, .contact-phone:hover {
     color: #6e7483;
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    .contact-grid {
+    width:100%;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 1.15rem;
+}
+}
+
+@media (max-width: 650px) {
+    .contact-grid {
+        padding: 0px;
+    }
+}
+
+@media (max-width: 450px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-photo {
+        width: 50%;
+        height: auto;
+    }
 }
 
 
@@ -508,6 +763,7 @@ th {
     margin: 0;
     padding: 20px;
 }
+
 /*large desktop 1440px and up */
 @media (min-width: 1440px) {
 
