@@ -19,13 +19,27 @@
 
             <img src="images/sufw_logo.webp" alt="Southern Utah Wildlife Foundation logo" class="logo">
 
-             <h2 class="header-title">Southern Utah Wildlife Foundation</h2>
+            <h2 class="header-title">Southern Utah Wildlife Foundation</h2>
+
+            <div class="desktop-nav-container">
+                <nav class="nav-desktop">
+                    <h3>Explore</h3>
+                </nav>
+                <div class="nav-desktop-content">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="donate.html">Donate</a>
+                    <a href="volunteer.html">Volunteer</a>
+                    <a href="mission.html">Mission</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+
 
             <nav class="navbar lg:navbar-expand bg-1 fg-2">
                 <div class="container-fluid">
-                    <a class="navbar-brand hamburger" href="#"></a>
-                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
-                        <img src="images/hamburger-menu.webp" alt="" class="hamburger-icon" style="width: 60px; height: auto;">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+                        <img src="images/hamburger-menu.gif" alt="Hamburger Menu Icon" class="hamburger-icon">
                     </button>
                     <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
                         <div class="drawer-header">
@@ -65,15 +79,28 @@
     
     <div class="lower-body">
         <!-- left image pane-->
-        <div class="left-image-pane">
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image0" alt="">
+        <div class="left-sidebar">
+            <div class="left-image-pane">
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image0" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image1" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image2" alt="">
+                </div>
             </div>
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image1" alt="">
-            </div>
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image2" alt="">
+            <div class="left-bottom-image-pane">
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image7" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image8" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image9" alt="">
+                </div>
             </div>
         </div>
         <!-- main content -->
@@ -84,6 +111,10 @@
                 <p>
                    At the Southern Utah Wildlife Foundation (SUWF), our mission is to protect and preserve the distinct wildlife and natural habitats of Southern Utah across desert canyons, red-rock mesas, high-elevation forests, and waterways. We work to keep native species and fragile ecosystems resilient against pressures like habitat fragmentation, drought, and human activity by pairing hands-on habitat restoration and wildlife-friendly corridor efforts with accessible community education. Through practical fieldwork and local stewardship, we aim to safeguard thriving wild spaces for future generations and connect our community with the landscapes we all call home. 
                 </p>
+                <div class="content-image-container">
+                    <br>
+                    <<img class="content-image" id="image6" alt="">
+                </div>
                 <br>
                 <h2>Where We Work</h2>
                 <br>
@@ -246,6 +277,7 @@
     <script type="module" src="scripts/script.js"></script>
     <script src="scripts/animals.js"></script>
     <script src="scripts/animations.js"></script>
+    <script src="scripts/navanimation.js"></script>
 </body>
 </html>
 
