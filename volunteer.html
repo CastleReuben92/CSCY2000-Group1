@@ -20,13 +20,27 @@
 
             <img src="images/sufw_logo.webp" alt="Southern Utah Wildlife Foundation logo" class="logo">
 
-             <h2 class="header-title">Southern Utah Wildlife Foundation</h2>
+            <h2 class="header-title">Southern Utah Wildlife Foundation</h2>
+
+            <div class="desktop-nav-container">
+                <nav class="nav-desktop">
+                    <h3>Explore</h3>
+                </nav>
+                <div class="nav-desktop-content">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="donate.html">Donate</a>
+                    <a href="volunteer.html">Volunteer</a>
+                    <a href="mission.html">Mission</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+
 
             <nav class="navbar lg:navbar-expand bg-1 fg-2">
                 <div class="container-fluid">
-                    <a class="navbar-brand hamburger" href="#"></a>
-                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
-                        <img src="images/hamburger-menu.webp" alt="" class="hamburger-icon" style="width: 60px; height: auto;">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+                        <img src="images/hamburger-menu.gif" alt="Hamburger Menu Icon" class="hamburger-icon">
                     </button>
                     <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
                         <div class="drawer-header">
@@ -66,15 +80,28 @@
 
     <div class="lower-body">
         <!-- left image pane-->
-        <div class="left-image-pane">
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image0" alt="">
+        <div class="left-sidebar">
+            <div class="left-image-pane">
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image0" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image1" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image2" alt="">
+                </div>
             </div>
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image1" alt="">
-            </div>
-            <div class="sidebar-image-container">
-                <img class="sidebar-image" id="image2" alt="">
+            <div class="left-bottom-image-pane">
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image7" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image8" alt="">
+                </div>
+                <div class="sidebar-image-container">
+                    <img class="sidebar-image" id="image9" alt="">
+                </div>
             </div>
         </div>
         <!-- main content -->
@@ -82,11 +109,13 @@
             <section class="content">
                 <h1>Become a Volunteer</h1>
                 
-                <p>Volunteers are the heartbeat of the **Southern Utah Wildlife Foundation (SUWF)**, turning conservation goals into real, visible change across desert canyons, red-rock mesas, high-elevation forests, and waterways. Whether helping clear invasive plants along a wash, building wildlife-friendly fencing, or leading community outreach, volunteers give local ecosystems extra hands and attentive eyes where they are needed most. Their impact multiplies what a small team or limited budget can accomplish, helping reconnect fragmented habitats, protect cleaner water, and keep Southern Utah's native species moving and thriving.</p>
+                <p>Volunteers are the heartbeat of the SUWF, turning conservation goals into real, visible change across desert canyons, red-rock mesas, high-elevation forests, and waterways. Whether helping clear invasive plants along a wash, building wildlife-friendly fencing, or leading community outreach, volunteers give local ecosystems extra hands and attentive eyes where they are needed most. Their impact multiplies what a small team or limited budget can accomplish, helping reconnect fragmented habitats, protect cleaner water, and keep Southern Utah's native species moving and thriving.</p>
+                <div class="content-image-container">
+                    <br>
+                    <img class="content-image" id="image6" alt="">
+                </div>
                 <br>
-                <p>Because Southern Utah's landscapes face ongoing pressures from habitat fragmentation, drought, and human activity, volunteers are essential to keeping pace with everyday stewardship. Conservation doesn't happen all at once—it takes steady, seasonal care and community commitment to pair scientific planning with action on the ground.</p>
-                <br>
-                <p></p>
+                <p>Because Southern Utah's landscapes face ongoing pressures from habitat fragmentation, drought, and human activity, volunteers are essential to keeping pace with everyday stewardship. Conservation doesn't happen all at once. It takes steady, seasonal care and community commitment to pair scientific planning with action on the ground.</p>
                 <br>
                 <!-- volunteer table -->
                 <table class="volunteer-table">
@@ -116,76 +145,56 @@
                         <td>Multiplies hands-on conservation reach across local projects without adding overhead costs</td>
                     </tr>
                 </table>
-
-                    <h2>Volunteer Registration</h2>
-                    <p>Interested in helping protect Southern Utah's wildlife? Complete the form below to tell us a little about yourself and how you'd like to help.</p>
-
-                    <form class="volunteer-form" action="#" method="get">
-
-                        <fieldset>
-                            <legend>Personal Information</legend>
-
-                            <div class="volunteer-form-group">
-                                <label for="first-name">First Name</label>
-                                <input type="text" id="first-name" name="first-name" required>
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="last-name">Last Name</label>
-                                <input type="text" id="last-name" name="last-name" required>
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" name="email" required>
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="phone">Phone Number</label>
-                                <input type="tel" id="phone" name="phone" required>
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="city">City of Residence</label>
-                                <input type="text" id="city" name="city" required>
-                            </div>
-                        </fieldset>
-
-                        <fieldset>
-                            <legend>Volunteer Preferences</legend>
-
-                            <div class="volunteer-form-group">
-                                <label for="start-date">Preferred Start Date</label>
-                                <input type="date" id="start-date" name="start-date">
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="habitat">Habitat Restoration</label>
-                                <input type="checkbox" id="habitat" name="interests" value="Habitat Restoration">
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="wildlife">Wildlife Stewardship</label>
-                                <input type="checkbox" id="wildlife" name="interests" value="Wildlife Stewardship">
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="education">Community Education</label>
-                                <input type="checkbox" id="education" name="interests" value="Community Education">
-                            </div>
-
-                            <div class="volunteer-form-group">
-                                <label for="events">Community Events</label>
-                                <input type="checkbox" id="events" name="interests" value="Community Events">
-                            </div>
-                        </fieldset>
-
-                        <button type="submit" class="volunteer-submit">Submit Registration</button>
-
-                    </form>
-
+                <table class="volunteer-table-tablet">
+                    <tr style="background-color: #e9ecf0;">
+                        <th>Habitat Restoration</th>
+                        <th>Wildlife Corridors and Stewardship</th>
+                    </tr>
+                    <tr style="background-color: #db8160;">
+                        <td>Clearing invasive plants, planting native vegetation, and repairing local ecosystems</td>
+                        <td>Protecting safe movement and clean water across canyons, mesas, forests, and waterways</td>
+                    </tr>
+                    <tr style="background-color: #eea485; font-weight: bold;">
+                        <td>Restores damaged canyon washes and mesa slopes so native plants and wildlife can recover</td>
+                        <td>Keeps migration paths open and waterways cleaner for native species across Southern Utah</td>
+                    </tr>
+                    <tr style="background-color: #e9ecf0;">
+                        <th>Community Education & Outreach</th>
+                        <th>Volunteer Hours & Events</th>
+                    </tr>
+                    <tr style="background-color: #db8160;">
+                        <td>Hosting workshops and connecting residents and visitors with local conservation</td>
+                        <td>Overall participation, cleanup drives, and seasonal conservation workdays</td>
+                    </tr>
+                    <tr style="background-color: #eea485; font-weight: bold;">
+                        <td>Helps locals and visitors make wildlife-friendly choices that protect habitats year-round</td>
+                        <td>Multiplies hands-on conservation reach across local projects without adding overhead costs</td>
+                    </tr>
+                </table>
+                <table class="volunteer-table-mobile">
+                    <tr><th colspan="2">Habitat Restoration</th></tr>
+                    <tr style="background-color: #eea485;">
+                        <td>Clearing invasive plants, planting native vegetation, and repairing local ecosystems</td>
+                        <td>Restores damaged canyon washes and mesa slopes so native plants and wildlife can recover</td>
+                    </tr>
+                    <tr><th colspan="2">Wildlife Corridors and Stewardship</th></tr>
+                    <tr style="background-color: #db8160;">
+                        <td>Protecting safe movement and clean water across canyons, mesas, forests, and waterways</td>
+                        <td>Keeps migration paths open and waterways cleaner for native species across Southern Utah</td>
+                    </tr>
+                    <tr><th colspan="2">Community Education & Outreach</th></tr>
+                    <tr style="background-color: #eea485;">
+                        <td>Hosting workshops and connecting residents and visitors with local conservation</td>
+                        <td>Helps locals and visitors make wildlife-friendly choices that protect habitats year-round</td>
+                    </tr>
+                    <tr><th colspan="2">Volunteer Hours & Events</th></tr>
+                    <tr style="background-color: #db8160;">
+                        <td>Overall participation, cleanup drives, and seasonal conservation workdays</td>
+                        <td>Multiplies hands-on conservation reach across local projects without adding overhead costs</td>
+                    </tr>
+                </table>
                 <br>
-                <p>Volunteering is also deeply rewarding for the people who step up. It offers a direct way to give back to the wild places that make Southern Utah special, learn alongside local biologists and outdoor advocates, and build connection with neighbors who care about the same landscapes. Even a few hours of your time helps safeguard thriving ecosystems for future generations—and lets you be part of protecting the wildlife we all call home.</p>
+                <p>Volunteering is also deeply rewarding for the people who step up. It offers a direct way to give back to the wild places that make Southern Utah special, learn alongside local biologists and outdoor advocates, and build connection with neighbors who care about the same landscapes. Even a few hours of your time helps safeguard thriving ecosystems for future generations, and lets you be part of protecting the wildlife we all call home.</p>
                 <br>
                 <p style="font-weight: bold;">For volunteer information, please contact Jamie Riderdale at <a href="mailto:jamieriderdale@suwf.org?subject=Volunteer%20for%20SUWF" target="_blank">jamieriderdale@example.org</a></p>
                 <br>
@@ -206,7 +215,7 @@
     </div>
 
     <footer>
-        <p>&copy; 2026 My Website. All rights reserved.</p>
+        <p>&copy; 2026 Southern Utah Wildlife Foundation. All rights reserved.</p>
         <div role="group" aria-label="Share on social media">
             <a class="text-reset" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcastlereuben92.github.io%2FCSCY2000-Group1%2Fvolunteer.html">Share on Facebook</a>
             <span aria-hidden="true"> | </span>
@@ -218,6 +227,7 @@
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script src="scripts/script.js"></script>
     <script src="scripts/animals.js"></script>
+    <script src="scripts/navanimation.js"></script>
 </body>
 </html>
 

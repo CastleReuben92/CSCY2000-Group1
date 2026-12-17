@@ -37,7 +37,7 @@ for (let index = animalPhotos.length - 1; index > 0; index--) {
     [animalPhotos[index], animalPhotos[other]] = [animalPhotos[other], animalPhotos[index]];
 }
 
-animalPhotos.slice(0, 6).forEach(({ src, alt }, index) => {
+animalPhotos.slice(0, 10).forEach(({ src, alt }, index) => {
     const image = document.getElementById(`image${index}`);
     if (!image) return;
     image.alt = alt;

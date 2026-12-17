@@ -38,10 +38,17 @@ header {
 
 .header-title {
     font-weight: bold;
-    
+    color: #fff;
     font-size: clamp(2.5rem, 4cqw, 3rem);
 }
 
+.logo {
+    flex: 0 0 50px;
+    width: 70px;
+    height: auto;
+}
+
+/*media rules for the header */
 @media (max-width: 1029px) {
     .header-title {
         font-size: clamp(1.5rem, 4cqw, 2.5rem);
@@ -54,11 +61,126 @@ header {
     }
 }
 
-nav {
-    flex: 0 0 auto;
-    font-size: 1.5em;
+/* rules for the nav */
+.desktop-nav-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
     margin-left: auto;
-    margin-right: 90px;
+    margin-right: 1rem;
+
+    position: relative;
+
+    color: #fff;
+    
+}
+
+.nav-desktop {
+    display: flex;
+    font-size: 1.5em;
+
+    width: auto;
+    height: auto;
+    align-content: center;
+    justify-content: center;
+    padding: 10px 20px;
+
+    border: solid 4px #fff;
+
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+
+    animation: bottomCornersOpen;
+    animation-duration: 5s;
+    animation-direction: alternate;
+
+    background-color: #3c5953;
+
+}
+
+.nav-desktop:hover {
+    background-color: #688580;
+}
+
+.nav-desktop-content {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 0px;
+    overflow: hidden;
+    
+    background-color: #3c5953;
+
+    border: solid 0px #fff;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+
+    box-shadow: 3px 3px 10px black;
+}
+
+.nav-desktop-content > a {
+    margin: 0;
+    padding: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+
+    border-bottom: dotted 2px #fff;
+}
+
+.nav-desktop-content > a:hover {
+    background-color: #688580;
+}
+
+.nav-desktop h3 {
+    font-weight: bold;
+    align-self: center;
+}
+
+nav {
+    display: none;
+}
+
+/* mobile hamburger nav */
+@media (max-width: 1000px) {
+
+.desktop-nav-container {
+    display: none;
+}
+
+nav.navbar {
+    display: flex;
+    padding: 0px;
+    margin-left: auto;
+    margin-right: 1rem;
+    
+    width: 60px;
+    flex: 0 0 60px;
+
+    background: transparent;
+}
+
+.navbar .container-fluid {
+    width: auto;
+    padding: 0;
+    border: none;
+}
+.navbar .navbar-toggler {
+    width: auto;
+    height: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
 }
 
 .navlistcontainer {
@@ -74,6 +196,10 @@ nav {
 nav a {
     color: #f2eeef;
     text-decoration: none;
+
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 0.5rem;
     
     margin: 0 12px;
 }
@@ -86,11 +212,13 @@ nav li {
     display: inline;
 }
 
-.logo {
-    flex: 0 0 50px;
-    width: 70px;
+.hamburger-icon {
+    width: 60px;
     height: auto;
+    display: block;
 }
+}
+
 
 /* Main Content */
 main {
@@ -141,12 +269,13 @@ h2 {
 /* Content Section */
 .content {
     background-color: white;
-    margin-top: 2%;
-    margin-bottom: 2%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
     padding: 30px;
     border-radius: 8px;
 
     height: auto;
+
 }
 
 p {
@@ -238,6 +367,10 @@ input, select {
     gap: 0.5rem, 1.25rem;
 }
 
+.donation-slip {
+    grid-row: span 2;
+}
+
 .radio-group-label {
   font-size: 0.875rem;
   font-weight: 600;
@@ -265,6 +398,39 @@ input, select {
   margin: 0;
   accent-color: #0f766e;
   cursor: pointer;
+}
+
+/* tablet rules for donation page */
+@media (max-width: 1000px) {
+    .blank {
+        display: none;
+    }
+    .expdate {
+        grid-column: span 2;
+    }
+    .radio-group {
+        grid-column: span 6;
+    }
+}
+
+/* mobile rules for donation page */
+@media (max-width: 637px) {
+    .donation-form {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 2rem;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.15rem;
+    background-color: #C28759;
+    border: 1px solid #f2eeef;
+    border-radius: 10px;
+}
+.radio-group {
+        grid-column: span 3;
+    }
 }
 
 /* payment dialog rules */
@@ -337,7 +503,7 @@ input, select {
     justify-content: center;
 }
 
-.left-image-pane, .right-image-pane {
+.left-sidebar, .right-image-pane {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -360,6 +526,99 @@ input, select {
     margin: 1.25rem 0;
 }
 
+.left-bottom-image-pane {
+    display: none;
+}
+
+/* content images */
+@media (min-width: 801px) {
+    .content-image-container {
+        max-width: 0;
+        max-height: 0;
+        display: none;
+    }
+}
+/* tablet style rules for sidebar images */
+@media (max-width: 1000px) {
+    
+    .right-image-pane {
+        display: none;
+    }
+
+    .left-image-pane {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+
+        margin: 0% auto;
+
+        margin-top: 1rem;
+    }
+    .left-bottom-image-pane {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+
+        margin: 0% auto;
+    }
+
+    .left-sidebar {
+        display: flex;
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+        width: auto;
+    }
+
+    .content {
+        margin-right: 1rem;
+    }
+
+    .contact-page-animals {
+        display: none;
+    }
+
+    .contact-page-main {
+        max-width: 95%;
+    }
+
+}
+
+/* phone style rules for sidebar images*/
+@media (max-width: 800px) {
+    .left-image-pane,.right-image-pane, .left-sidebar {
+        max-width: 0px;
+        display: none;
+    }
+
+    main {
+        max-width: 95%;
+    }
+
+    .lower-body {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .content-image-container {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .content-image {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .content {
+        margin-right: 0px;
+    }
+}
 
 /* volunteer table styles */
 
@@ -374,6 +633,42 @@ table, th, td {
 th {
     width: 20%;
     font-size: 1.5rem;
+}
+
+.volunteer-table-tablet {
+    display: none;
+}
+
+.volunteer-table-mobile {
+    display: none;
+}
+
+/* mobile rules for the volunteer table */
+
+@media (max-width: 800px) {
+
+    .volunteer-table {
+        display: none;
+    }
+
+    .volunteer-table-tablet {
+        display: table;
+    }
+}
+
+@media (max-width: 613px) {
+
+    .volunteer-table-tablet {
+        display: none;
+    }
+
+    .volunteer-table-mobile {
+        display: table;
+    }
+
+    th {
+        background-color: #e9ecf0;
+    }
 }
 
 /* contact page styles */
@@ -415,7 +710,7 @@ th {
     width: 13vw;
     height: auto;
 
-    text-align: left;
+    text-align: center;
     align-self: center;
 
     aspect-ratio: 1 / 1;
@@ -437,7 +732,7 @@ th {
 .contact-role {
     font-size: 1rem;
 
-    text-align: left;
+    text-align: center;
     align-self: center;
 }
 
@@ -475,6 +770,429 @@ th {
 
 .contact-email:hover, .contact-phone:hover {
     color: #6e7483;
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    .contact-grid {
+    width:100%;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 1.15rem;
+}
+}
+
+@media (max-width: 650px) {
+    .contact-grid {
+        padding: 0px;
+    }
+}
+
+@media (max-width: 450px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-photo {
+        width: 50%;
+        height: auto;
+    }
+}
+
+
+/* drop down menu styles */
+
+.drop-down-header {
+    width: 100%;
+    height: auto;
+    background-color: #e9ecf0;
+    align-content: center;
+    /*padding-left: 20px;*/
+    padding: 10px 20px;
+
+    /*border-radius: 8px;*/
+
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+
+    animation: bottomCornersOpen;
+    animation-duration: 5s;
+    animation-direction: alternate;
+}
+
+.drop-down-header:hover {
+    background-color: #dde0e3;
+}
+
+.drop-down {
+    width: 100%;
+    height: 0px;
+    overflow: hidden;
+    
+    /*background-color: #e9ecf0;*/
+    background-color: #e9ecf0;
+
+    border-top: dotted 0px #c6c8cb;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.drop-down > p {
+    margin: 0;
+    padding: 20px;
+}
+
+/*large desktop 1440px and up */
+@media (min-width: 1440px) {
+
+    /* Keep header content from stretching edge to edge */
+    .header-content {
+        max-width: 1800px;
+        margin-inline: auto;
+    }
+
+    /* Hero: wide, shallow crop instead of a giant full-height photo */
+    .hero-image {
+        display: block;
+        width: 100%;
+        max-height: 380px;
+        object-fit: cover;
+        object-position: center 40%;
+    }
+
+    /* Three-column page: sidebar | content | sidebar, centered */
+    .lower-body {
+        max-width: 1800px;
+        margin-inline: auto;
+        gap: 2rem;
+        padding-inline: 2rem;
+        align-items: flex-start;
+    }
+
+    .left-sidebar,
+    .right-image-pane {
+        flex: 0 0 13%;
+        width: 13%;
+        max-width: 260px;
+        margin: 1% 0 0;
+        position: sticky;
+        top: 1.5rem;
+    }
+
+    .sidebar-image-container {
+        position: static;       /* sticky now lives on the pane */
+        margin-bottom: 1.25rem;
+        padding: 0.75rem;
+    }
+
+    .sidebar-image {
+        aspect-ratio: 1 / 1;    /* predictable heights so the sticky pane fits the viewport */
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Content column: fixed readable width instead of a % of the screen */
+    main {
+        flex: 0 1 60rem;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .content {
+        padding: 2.5rem;
+    }
+
+    .content > p {
+        max-width: 78ch;        /* keeps lines readable */
+        line-height: 1.7;
+    }
+
+    /* Contact cards: stop the photo growing with the viewport */
+    .contact-photo {
+        width: clamp(120px, 9vw, 180px);
+    }
+}
+
+
+/*Xl desktop 1920 */
+@media (min-width: 1920px) {
+
+    .hero-image {
+        max-height: 460px;
+    }
+
+    .lower-body {
+        max-width: 2000px;
+        gap: 2.5rem;
+    }
+
+    .left-image-pane,
+    .right-image-pane {
+        max-width: 300px;
+    }
+
+    main {
+        flex-basis: 64rem;
+    }
+
+    .content > p {
+        font-size: 1.3rem;
+    }
+}
+
+
+/*ultrawide 2560px */
+@media (min-width: 2560px) {
+
+    html {
+        font-size: 120%;        /* scales everything that uses rem/em */
+    }
+
+    .header-content,
+    .lower-body {
+        max-width: 2400px;
+    }
+
+    .hero-image {
+        max-height: 520px;
+    }
+}
+
+@page {
+    margin: 0.75in;
+}
+
+@media print {
+
+    /* --- Base --- */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    html {
+        font-size: 100%;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+        font-size: 11pt;
+        line-height: 1.45;
+    }
+
+    /* --- Hide things that make no sense on paper --- */
+    nav,
+    .navbar,
+    .drawer,
+    dialog,
+    .hero-image,
+    .left-image-pane,
+    .right-image-pane,
+    iframe,
+    .button,
+    #donate-button,
+    #acknowledge-btn {
+        display: none !important;
+    }
+
+    /* --- Header: logo + name, plain text, rule underneath --- */
+    header {
+        background: none;
+        color: #000;
+        padding: 0 0 8pt;
+        margin-bottom: 14pt;
+        text-align: left;
+        border-bottom: 2pt solid #3c5953;
+    }
+
+    .header-content {
+        display: flex;
+        align-items: center;
+        gap: 12pt;
+    }
+
+    .logo {
+        flex: 0 0 auto;
+        width: 0.7in;
+        height: auto;
+    }
+
+    .header-title {
+        font-size: 18pt;
+        color: #000;
+    }
+
+    /*  Layout: single column, full width  */
+    .lower-body {
+        display: block;
+    }
+
+    main {
+        max-width: none;
+        width: 100%;
+    }
+
+    .content {
+        background: none;
+        padding: 0;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    /* --- Type --- */
+    h1 { font-size: 24pt; margin-bottom: 8pt; }
+    h2 { font-size: 16pt; margin: 14pt 0 6pt; }
+    h3 { font-size: 13pt; }
+    p  { font-size: 11pt; }
+
+    h1, h2, h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    p {
+        orphans: 3;
+        widows: 3;
+    }
+
+    /* Print the address after outside links so it survives on paper */
+    main a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        word-break: break-all;
+    }
+
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+
+    /* --- Mission page: force every drop-down open --- */
+    .drop-down-menu {
+        break-inside: avoid;
+        margin-bottom: 8pt;
+    }
+
+    .drop-down-header {
+        background: none !important;
+        padding: 2pt 0 2pt 8pt;
+        border-left: 3pt solid #3c5953;
+        border-radius: 0 !important;
+    }
+
+    .drop-down {
+        height: auto !important;
+        overflow: visible !important;
+        background: none !important;
+        border: 0 !important;
+    }
+
+    .drop-down > p {
+        padding: 2pt 0 4pt 11pt;
+    }
+
+    /* --- Volunteer table --- */
+    table {
+        width: 100%;
+    }
+
+    table, th, td {
+        border: 1pt solid #000;
+        padding: 5pt 8pt;
+        text-align: left;
+    }
+
+    th {
+        width: auto;
+        font-size: 11pt;
+    }
+
+    tr {
+        break-inside: avoid;
+        background: none !important;   /* beats the inline row colors */
+    }
+
+    tr:first-child {
+        background: #eee !important;
+    }
+
+    /* --- Contact page: two cards per row, photos sized in inches --- */
+    .contact-grid {
+        padding: 0;
+        margin: 0;
+        gap: 10pt;
+    }
+
+    .contact-card {
+        grid-column: span 3;
+        background: none;
+        border: 1pt solid #999;
+        border-radius: 6pt;
+        padding: 10pt;
+        break-inside: avoid;
+    }
+
+    .contact-photo {
+        width: 1in;
+    }
+
+    .contact-name  { font-size: 13pt; line-height: 1.3; }
+    .contact-role  { font-size: 10pt; }
+    .contact-phone,
+    .contact-email { font-size: 10.5pt; color: #000; }
+
+    /* --- Donation form: prints as a plain mail-in form --- */
+    .donation-form {
+        max-width: none;
+        margin: 8pt 0 0;
+        padding: 10pt;
+        gap: 8pt;
+        background: none;
+        border: 1pt solid #000;
+        border-radius: 0;
+        break-inside: avoid;
+    }
+
+    label,
+    .radio-group-label {
+        color: #000;
+    }
+
+    input,
+    select {
+        background: none;
+        border: 0;
+        border-bottom: 1pt solid #000;
+        border-radius: 0;
+        color: #000;
+    }
+
+    .grid-spacer {
+        min-height: 1pt;
+        background-color: #999;
+    }
+
+    /* --- Footer --- */
+    footer {
+        background: none;
+        color: #000;
+        margin-top: 18pt;
+        padding: 8pt 0 0;
+        border-top: 1pt solid #999;
+        text-align: center;
+        font-size: 9pt;
+    }
+
+    footer p {
+        font-size: 9pt;
+    }
 }
 header {
     background-color: var(--primary);
