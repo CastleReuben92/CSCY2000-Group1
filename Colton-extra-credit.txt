@@ -1,0 +1,55 @@
+Extra Credit Opportunity: Usability Testing
+Colton Sam Fong
+CSCY 2000 - Web Development
+Southern Utah Wildlife Foundation Website
+
+TEST PROMPTS
+
+1. Starting on the Home page, find the Mission page and identify the foundation's purpose.
+2. Find the Volunteer page and locate the volunteer sign-up form.
+3. Starting on the About page, find the Facebook and LinkedIn links for sharing the website.
+
+PARTICIPANT RESULTS
+
+Participant 1
+
+Prompt 1: They found the Mission page and were able to identify the foundation's purpose easily.
+Feedback: No issues or suggestions.
+
+Prompt 2: They went to the Volunteer page and found the sign-up form without any trouble.
+Feedback: No issues or suggestions.
+
+Prompt 3: They returned to the Home page, scrolled to the footer, and found the social media links. They completed all three tasks without assistance.
+Feedback: No difficulty using the social media links.
+
+Participant 2
+
+Prompt 1: They had no trouble finding the Mission page and identifying the foundation's purpose.
+Feedback: No issues or suggestions.
+
+Prompt 2: They went to the Volunteer page and found the sign-up form right away.
+Feedback: No issues or suggestions.
+
+Prompt 3: They remained on the About page and scrolled to the footer but initially overlooked the social media links because they were displayed as plain blue text.
+Feedback: They said they're used to the icons at the bottom.
+
+Participant 3
+
+Prompt 1: They found the Mission page and completed the task without any problems.
+Feedback: No issues or suggestions.
+
+Prompt 2: They found the sign-up form on the Volunteer page without any issues.
+Feedback: No issues or suggestions.
+
+Prompt 3: They navigated from the About page to the Home page and scrolled to the footer. They overlooked the social media links and returned to the navigation bar before checking the footer again, where they found the links.
+Feedback: They expected to see social media icons instead of plain text links, which made the links difficult to locate.
+
+PRIORITIZED IMPROVEMENT
+
+All three participants completed the first two tasks without difficulty. However, only one participant found the social media links without difficulty. The other two had a hard time because the links were displayed as plain blue text rather than social media icons.
+
+I prioritized improving the visibility of these links because two of the three participants had the same problem. 
+
+IMPLEMENTATION
+
+I changed the Facebook and LinkedIn links to display their  icons instead of plain text. I made the changes in the shared styles.css file so that they appear consistently in the footer of all six main pages.
